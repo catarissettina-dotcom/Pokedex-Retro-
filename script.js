@@ -9,7 +9,7 @@ searchBtn.addEventListener('click', () => {
 
     fetch(`https://pokeapi.co/api/v2/pokemon/${name}`)
         .then(response => {
-            if (!response.ok) throw new Error("Pokémon no encontrado");
+            if (!response.ok) throw new Error("Pokémon no encontrado :(");
             return response.json();
         })
         .then(data => {
