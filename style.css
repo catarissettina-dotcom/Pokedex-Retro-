@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+    to bottom, 
+    #ff0000 0%, #ff0000 49%, 
+    #000000 49%, #000000 51%, 
+    #ffffff 51%, #ffffff 100%
+);
+}
+.container {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 2rem;
+    border-radius: 20px;
+    border: 6px double #cc0000; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 320px;
+    transform: translateY(25%);
+}
+h1 {
+    font-family: 'Press Start 2P', cursive;
+    color: #333;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+.search-box {
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+}
+input {
+    padding: 12px;
+    border: 3px solid #0a0000;
+    border-radius: 8px 0 0 8px;
+    width: 55%;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.6rem;
+    outline: none;
+}
+button {
+    padding: 12px 15px;
+    background-color: #ff0000;
+    color: white;
+    border: 3px solid #cc0000;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.6rem;
+}
+.card h2 {
+    font-family: 'Press Start 2P', cursive;
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+.card img {
+    width: 150px;
+    image-rendering: pixelated;
+    filter: drop-shadow(5px 5px 0px rgba(0,0,0,0.1));
+}
+.card p {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.7rem;
+}
+
+button:hover {
+    background-color: #cc0000;
+}
+button:active {
+    transform: scale(0.95);
+}
+.card h2 {
+    font-family: 'Press Start 2P', cursive;
+    color: #222;
+    margin-top: 20px;
+    font-size: 1rem;
+}
+.card img {
+    width: 160px;
+    image-rendering: pixelated; 
+    filter: drop-shadow(5px 5px 0px rgba(0,0,0,0.2));
+}
+.card p {
+    font-family: 'Press Start 2P', cursive; 
+    font-size: 0.7rem;
+    color: #444;
+}
